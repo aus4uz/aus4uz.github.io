@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>胸图_胸部影像图谱与阅片参考_胸片胸部CT影像资料库</title>
+<meta name="description" content="胸图是面向影像科医生与临床医师的胸部影像图谱平台，提供胸片、胸部CT胸图对照、解剖标注、病例解析与读片训练，助你系统掌握胸部影像判读要点。">
+<meta name="keywords" content="胸图,胸部影像,胸片,胸部CT,影像图谱,阅片">
+<meta property="og:title" content="胸图｜胸部影像图谱与阅片参考资料库">
+<meta property="og:description" content="系统化的胸图资料库：胸部正侧位片、胸部CT、解剖标注与临床病例对照，支持按部位与模态筛选的读片训练。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f5f8b;
+  --primary-dark:#134266;
+  --primary-soft:#e6f0f7;
+  --accent:#c8613f;
+  --accent-soft:#fbeae4;
+  --neutral-900:#1a2329;
+  --neutral-700:#3d4a53;
+  --neutral-500:#68787f;
+  --neutral-300:#c8d3d8;
+  --neutral-100:#f2f6f8;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,66,102,.10);
+  --shadow-hover:0 14px 36px rgba(19,66,102,.18);
+  --max:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--neutral-700);
+  background:#fff;
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{color:var(--neutral-900);line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary-dark);color:#fff;padding:.7rem 1.1rem;z-index:200;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--neutral-300);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;color:var(--primary-dark);letter-spacing:1px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--primary) 0%,#3d8fbc 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--neutral-500);letter-spacing:.5px;margin-top:-4px}
+.nav-toggle{
+  margin-left:auto;display:grid;place-items:center;
+  width:44px;height:40px;border-radius:10px;border:1px solid var(--neutral-300);
+  background:#fff;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--primary-dark);margin:3px 0;border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.site-nav{width:100%;display:none}
+.site-nav.open{display:block}
+.site-nav ul{list-style:none;margin:.4rem 0 1rem;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.site-nav a{
+  display:block;padding:.6rem .7rem;border-radius:9px;font-size:.98rem;color:var(--neutral-700);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--primary-soft);color:var(--primary-dark)}
+.site-nav a.active{background:var(--primary-soft);color:var(--primary-dark);font-weight:600}
+.header-cta{
+  display:none;padding:.55rem 1.1rem;border-radius:999px;background:var(--primary);color:#fff;
+  font-size:.92rem;font-weight:600;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--primary-dark);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(120deg,rgba(19,66,102,.93) 0%,rgba(31,95,139,.88) 52%,rgba(200,97,63,.82) 100%),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:3.4rem 0 3.6rem;display:grid;gap:2rem}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;padding:.35rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.7rem;text-shadow:0 2px 18px rgba(0,0,0,.18)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);max-width:56ch;color:rgba(255,255,255,.94)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,background .2s,box-shadow .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(200,97,63,.35)}
+.btn-primary:hover{background:#b1502f;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.8rem .9rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.85)}
+
+/* section base */
+section{padding:3.2rem 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--primary);background:var(--primary-soft);padding:.25rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--neutral-500);margin-bottom:0}
+.bg-soft{background:var(--neutral-100)}
+
+/* search + filter */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;min-width:200px}
+.search-box input{
+  width:100%;padding:.75rem 1rem .75rem 2.5rem;border-radius:999px;border:1px solid var(--neutral-300);
+  font-size:.95rem;font-family:inherit;color:var(--neutral-900);background:#fff;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--primary);box-shadow:0 0 0 4px var(--primary-soft);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  font-size:1.15rem;color:var(--neutral-500);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--neutral-300);background:#fff;
+  font-size:.88rem;color:var(--neutral-700);cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.result-note{font-size:.88rem;color:var(--neutral-500);margin-bottom:1.1rem}
+.result-note b{color:var(--primary-dark)}
+
+/* card grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:1fr}
+.card{
+  background:#fff;border:1px solid var(--neutral-300);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#a9c4d6}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--primary-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(19,66,102,.88);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:6px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{margin:0;font-size:.92rem;color:var(--neutral-500)}
+.card-meta{margin-top:auto;padding-top:.7rem;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:var(--neutral-500);border-top:1px dashed var(--neutral-300)}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;
+  background:var(--neutral-100);border:1px solid var(--neutral-300);border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;color:var(--neutral-700);cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a1482a;font-weight:600}
+.like-btn.liked .heart{transform:scale(1.2)}
+.heart{display:inline-block;transition:transform .2s}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;border:1px dashed var(--neutral-300);
+  border-radius:var(--radius);color:var(--neutral-500);background:#fff;
+}
+
+/* atlas / anatomy columns */
+.split{display:grid;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:var(--primary-soft)}
+.split figcaption{font-size:.82rem;color:var(--neutral-500);padding:.7rem 1rem;background:#fff;border-top:1px solid var(--neutral-300)}
+.point-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.point-list li{
+  position:relative;padding-left:2.1rem;font-size:.96rem;
+}
+.point-list li::before{
+  content:"✓";position:absolute;left:0;top:.1rem;width:1.45rem;height:1.45rem;border-radius:50%;
+  background:var(--primary-soft);color:var(--primary-dark);font-size:.82rem;display:grid;place-items:center;font-weight:700;
+}
+.point-list li b{color:var(--neutral-900)}
+
+/* accordion FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--neutral-300);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.1rem;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--neutral-900);position:relative;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--primary-soft)}
+.faq-q::after{
+  content:"+";position:absolute;right:1.05rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--primary);font-weight:400;transition:transform .25s;
+}
+.faq-q[aria-expanded="true"]{background:var(--primary-soft);color:var(--primary-dark)}
+.faq-q[aria-expanded="true"]::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a-inner{padding:0 1.1rem 1.05rem;font-size:.94rem;color:var(--neutral-700)}
+
+/* steps */
+.steps{display:grid;gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--neutral-300);border-radius:var(--radius);padding:1.3rem 1.25rem 1.35rem;
+  position:relative;box-shadow:var(--shadow);counter-increment:step;
+  transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  content:counter(step,decimal-leading-zero);position:absolute;top:-14px;left:1.2rem;
+  background:linear-gradient(135deg,var(--primary),#3d8fbc);color:#fff;font-weight:700;font-size:.9rem;
+  padding:.25rem .7rem;border-radius:8px;letter-spacing:1px;
+}
+.step h3{margin-top:.55rem;font-size:1.05rem}
+.step p{margin:0;font-size:.92rem;color:var(--neutral-500)}
+
+/* news timeline */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;gap:.8rem;padding:1.1rem 1.15rem;background:#fff;border:1px solid var(--neutral-300);
+  border-radius:12px;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#a9c4d6;box-shadow:var(--shadow);transform:translateX(4px)}
+.news-date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.news-item h3{margin:.15rem 0 .3rem;font-size:1.02rem}
+.news-item p{margin:0;font-size:.92rem;color:var(--neutral-500)}
+
+/* action bar / floating */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.8rem;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.05rem;border-radius:999px;
+  border:1px solid var(--neutral-300);background:#fff;color:var(--neutral-700);cursor:pointer;
+  font-family:inherit;font-size:.88rem;transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-1px)}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a1482a;font-weight:600}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--neutral-900);color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:150;
+  max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-dark) 0%,var(--primary) 60%,#2f7ba8 100%);
+  color:#fff;border-radius:18px;padding:2.2rem 1.5rem;display:grid;gap:1.4rem;align-items:center;
+  box-shadow:0 18px 40px rgba(19,66,102,.25);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);margin-bottom:0}
+
+/* footer */
+.site-footer{background:var(--neutral-900);color:#b9c6cd;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:#93a4ad}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+.footer-links a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#7d8f98;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.15rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(19,66,102,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (min-width:768px){
+  section{padding:3.8rem 0}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{padding:4.4rem 0 4.6rem}
+  .split{grid-template-columns:1.05fr .95fr;gap:2.6rem}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .news-list{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .cta-band{grid-template-columns:1.4fr auto;padding:2.6rem 2.4rem}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none}
+  .site-nav{width:auto;display:block;margin-left:auto}
+  .site-nav ul{flex-direction:row;margin:0;gap:.1rem}
+  .site-nav a{padding:.5rem .85rem;font-size:.95rem}
+  .header-cta{display:inline-flex}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .hero-inner{grid-template-columns:1.2fr .8fr;align-items:center;padding:5rem 0}
+  .hero-side{display:block}
+  .news-list{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"胸图",
+      "url":"https://www.xiongtu.example/",
+      "description":"胸图是胸部影像图谱与阅片参考平台，汇集胸片、胸部CT、解剖标注与临床病例对照资料。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.xiongtu.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"胸图医学影像研究组",
+      "url":"https://www.xiongtu.example/",
+      "logo":"https://www.xiongtu.example/logo.png",
+      "description":"长期从事胸部影像图谱整理、读片训练与临床对照研究的专业团队。",
+      "sameAs":["https://www.xiongtu.example/about"]
+    },
+    {
+      "@type":"FAQuestionPage",
+      "mainEntity":[
+        {"@type":"Question","name":"胸图适合哪些人使用？","acceptedAnswer":{"@type":"Answer","text":"胸图面向影像科医生、临床各科医师、医学生与规培学员，也适合希望系统复习胸部影像判读要点的进修人员。"}},
+        {"@type":"Question","name":"胸图里的影像标注是否可以直接用于教学？","acceptedAnswer":{"@type":"Answer","text":"胸图提供可复用的解剖标注与病例对照说明，可用于教学演示与个人学习，正式发表或商业使用需遵守平台的授权约定。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="胸图 首页">
+      <span class="logo-mark" aria-hidden="true">胸</span>
+      <span>胸图<small>胸部影像图谱资料库</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#atlas">影像图谱</a></li>
+        <li><a href="#anatomy">解剖对照</a></li>
+        <li><a href="#reading">读片路径</a></li>
+        <li><a href="#news">前沿动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#atlas">开始阅片</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">胸图 · 影像判读的日常工具</span>
+        <h1>胸图：把胸部影像判读变成可复用的日常训练</h1>
+        <p class="lead">胸图以胸片与胸部CT为核心，围绕肺野、纵隔、胸膜、胸壁与膈肌建立可检索的胸图图谱。每一组胸图都包含解剖标注、关键征象提示与临床情境说明，让繁复的胸部影像阅读有章可循。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#atlas">浏览胸图专辑</a>
+          <a class="btn btn-ghost" href="#reading">查看读片路径</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,860+</b><span>精选胸图影像</span></div>
+          <div><b>120+</b><span>解剖标注要点</span></div>
+          <div><b>36</b><span>临床对照专题</span></div>
+        </div>
+      </div>
+      <figure class="hero-side" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=900&q=70" alt="胸图资料库中的胸部影像阅片场景，医师在灯箱前比对胸部正位片与胸部CT胸图" loading="lazy" style="border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.28)" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="atlas">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">胸图专辑</span>
+        <h2>按模态与部位组织的胸图影像图谱</h2>
+        <p>下面的每一组胸图都经过统一整理：先给出模态与部位，再提示判读要点，最后附上常见易混征象的区分线索。使用搜索框输入部位、征象或检查方式，即可实时筛选胸图。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索胸图</label>
+          <input type="search" id="searchInput" placeholder="搜索部位、征象或检查方式，如：肺野、纵隔、磨玻璃" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="胸图分类筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部胸图</button>
+          <button class="chip" type="button" data-filter="xray" aria-pressed="false">胸片</button>
+          <button class="chip" type="button" data-filter="ct" aria-pressed="false">胸部CT</button>
+          <button class="chip" type="button" data-filter="anatomy" aria-pressed="false">解剖标注</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示 <b id="resultCount">6</b> 组胸图</p>
+
+      <div class="grid" id="atlasGrid">
+        <article class="card" data-cat="xray" data-keys="胸片 正位 肺野 肋膈角 肺纹理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=70" alt="胸图精选：胸部正位片显示双肺野透亮度与肺纹理走向的对照示例" loading="lazy" width="800" height="500">
+            <span class="badge">胸片</span>
+          </div>
+          <div class="card-body">
+            <h3>胸部正位胸图：肺野与肺纹理的系统通读</h3>
+            <p>从胸廓对称性开始，依次核对双肺野透亮度、肺纹理分布与肺门结构，建立一张胸图可复述的判读顺序。</p>
+            <div class="card-meta">
+              <span>基础判读</span>
+              <button class="like-btn" type="button" data-count="128" aria-label="为这组胸图点赞"><span class="heart">♥</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="xray" data-keys="胸片 侧位 心后间隙 膈肌 胸膜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=800&q=70" alt="胸图对照：胸部侧位片心后间隙、膈肌轮廓与后肋膈角的观察示意" loading="lazy" width="800" height="500">
+            <span class="badge">胸片</span>
+          </div>
+          <div class="card-body">
+            <h3>侧位胸图：被正位片藏起来的三个区域</h3>
+            <p>心后间隙、后肋膈角与胸骨后间隙常被忽略。侧位胸图能补足这些角落，为胸片的整体判读补上关键拼图。</p>
+            <div class="card-meta">
+              <span>进阶判读</span>
+              <button class="like-btn" type="button" data-count="96" aria-label="为这组胸图点赞"><span class="heart">♥</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ct" data-keys="胸部CT 肺窗 磨玻璃 结节 纵隔窗">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=70" alt="胸图专题：胸部CT肺窗下磨玻璃密度影与周围血管关系的对照展示" loading="lazy" width="800" height="500">
+            <span class="badge">胸部CT</span>
+          </div>
+          <div class="card-body">
+            <h3>胸部CT胸图：肺窗与纵隔窗的联动阅读</h3>
+            <p>同一层面的肺窗与纵隔窗是一组胸图的两面。学会在窗位之间切换，是胸部CT判读效率提升最快的环节。</p>
+            <div class="card-meta">
+              <span>胸部CT</span>
+              <button class="like-btn" type="button" data-count="214" aria-label="为这组胸图点赞"><span class="heart">♥</span><span class="num">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ct" data-keys="胸部CT 纵隔 淋巴结 血管 增强">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=800&q=70" alt="胸图影像：胸部CT纵隔窗显示气管旁与肺门区结构关系的示例" loading="lazy" width="800" height="500">
+            <span class="badge">胸部CT</span>
+          </div>
+          <div class="card-body">
+            <h3>纵隔窗胸图：气管旁与肺门区结构辨识</h3>
+            <p>以支气管分叉层面为基准，逐层确认血管与淋巴结的相对位置，建立纵隔结构的三维印象。</p>
+            <div class="card-meta">
+              <span>解剖定位</span>
+              <button class="like-btn" type="button" data-count="152" aria-label="为这组胸图点赞"><span class="heart">♥</span><span class="num">152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anatomy" data-keys="解剖标注 胸壁 胸膜 膈肌 肺门">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=800&q=70" alt="胸图解解剖标注：胸壁、胸膜、膈肌与肺门区域的层级对应关系" loading="lazy" width="800" height="500">
+            <span class="badge">解剖标注</span>
+          </div>
+          <div class="card-body">
+            <h3>解剖标注胸图：把结构名字钉在位置上</h3>
+            <p>标注不是贴在图上，而是贴在判读的思考路径上。胸图的标注体系按由外向内、由上向下的顺序组织。</p>
+            <div class="card-meta">
+              <span>解剖基础</span>
+              <button class="like-btn" type="button" data-count="88" aria-label="为这组胸图点赞"><span class="heart">♥</span><span class="num">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anatomy" data-keys="解剖标注 肺段 支气管 血管 肺野">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=800&q=70" alt="胸图影像资料：肺段支气管与伴行血管在胸片和胸部CT上的对应关系" loading="lazy" width="800" height="500">
+            <span class="badge">解剖标注</span>
+          </div>
+          <div class="card-body">
+            <h3>肺段胸图：从支气管树反推病灶所在</h3>
+            <p>肺段不是记忆题，而是推理题。胸图用伴行血管与支气管的走行关系，帮助把平面影像还原成空间定位。</p>
+            <div class="card-meta">
+              <span>定位训练</span>
+              <button class="like-btn" type="button" data-count="103" aria-label="为这组胸图点赞"><span class="heart">♥</span><span class="num">103</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有匹配到相关胸图，试试换成「肺野」「纵隔」「磨玻璃」等关键词。</div>
+
+      <div class="toolbar">
+        <button class="icon-btn" type="button" id="saveBtn" aria-pressed="false">☆ 收藏本页胸图专题</button>
+        <button class="icon-btn" type="button" id="copyBtn">复制本页链接</button>
+        <button class="icon-btn" type="button" id="shareBtn">分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="anatomy" class="bg-soft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">解剖对照</span>
+        <h2>胸图的判读地基：五个必须熟悉的观察区块</h2>
+        <p>一张胸图的信息量远超肉眼第一眼所能接收。把胸图拆成五个区块逐一核对，是减少漏诊最稳妥的做法，也是胸图资料库组织内容的底层逻辑。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?auto=format&fit=crop&w=900&q=70" alt="胸图对照示意：胸部影像上肺野、肺门、纵隔、胸膜与膈肌五个观察区块" loading="lazy" width="900" height="600">
+          <figcaption>胸图对照示意：五个观察区块共同构成系统的胸部影像读片框架。</figcaption>
+        </figure>
+        <div>
+          <ul class="point-list">
+            <li><b>肺野与肺纹理：</b>胸图判读中第一个需要横向比对的区域。左右透亮度是否对称、肺纹理是否向肺野中带以外延伸，往往是最早的信号。</li>
+            <li><b>肺门与纵隔：</b>胸图里最容易被“看得懂但说不清”的区域。以气管、隆突、左右主支气管为坐标系，位置关系就稳定了。</li>
+            <li><b>胸膜与肋膈角：</b>胸片上的肋膈角锐利与否，是胸图教学里反复强调的基础信号，侧位胸图能提供正位难以显示的补位信息。</li>
+            <li><b>胸壁与骨性结构：</b>肋骨、锁骨、胸椎的连续性检查不应被跳过，胸图中骨性结构的异常常常是临床线索的起点。</li>
+            <li><b>膈肌与膈下区域：</b>胸图观察到此为止才算完整。膈面形态、位置高低与膈下气体影共同影响整体判断。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">读片路径</span>
+        <h2>用胸图建立稳定可重复的阅片节奏</h2>
+        <p>胸图的价值不在于看了多少张，而在于每次看的方式是否一致。下面四步路径是胸图专题长期打磨出的阅读顺序，适合在晨会讨论与个人训练中反复使用。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先看质量，再看内容</h3>
+          <p>胸图的体位、吸气程度、对比度与曝光条件，直接决定哪些征象可信。质量不合格的胸图，结论应当保留。</p>
+        </div>
+        <div class="step">
+          <h3>先按区块，再按征象</h3>
+          <p>沿五个区块依次扫过，不因某一处显眼而提前下结论。胸图的系统扫查是抵抗“看见即停止”的最好办法。</p>
+        </div>
+        <div class="step">
+          <h3>先做单张，再做串联</h3>
+          <p>正侧位胸图、不同层厚的胸部CT胸图相互印证。孤立的一张影像，解释力永远有限。</p>
+        </div>
+        <div class="step">
+          <h3>先记过程，再记结论</h3>
+          <p>胸图训练记录中，写下判断依据比写下最终印象更有价值，因为它让下一次判断可以被检验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="bg-soft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">前沿动态</span>
+        <h2>胸图相关的近期资讯与专题进展</h2>
+        <p>胸图资料库持续跟踪胸部影像领域的读片方法更新、病例对照研究与教学实践变化，以下内容按时间倒序整理。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026-11-28</div>
+          <h3>胸图专题新增「肺窗—纵隔窗」联动标注</h3>
+          <p>新版胸图在胸部CT专题中加入同层面双窗联动标注，读片时可在同一位置上对照血管边缘与肺实质改变，减少窗口切换带来的位置错认。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-11-12</div>
+          <h3>胸图读片路径课程完成第二轮修订</h3>
+          <p>根据学员反馈，胸图将“先看质量”前置为第一步，并在每步补充常见失败案例，帮助初学者更快意识到质量因素对判读的影响。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-10-30</div>
+          <h3>胸图病例对照库新增胸膜相关专题</h3>
+          <p>本批次胸图聚焦肋膈角变钝与胸膜线增厚两类征象，配以侧位胸图与胸部CT胸图的双重展示，强调不同模态之间的信息互补。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-10-09</div>
+          <h3>胸图教学标注规范发布 1.0 版</h3>
+          <p>规范统一了胸图中解剖标注的命名粒度与层级关系，并规定标注位置必须落在结构边界而非结构中心，以便对照阅读。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-09-21</div>
+          <h3>胸图移动端检索体验优化上线</h3>
+          <p>胸图在手机端的搜索与分类筛选做了响应式调整，卡片信息密度下降、可点击区域扩大，便于在科室讨论间隙快速调取胸图。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-09-03</div>
+          <h3>胸图开放「我的阅片收藏」功能</h3>
+          <p>收藏功能上线后，胸图用户可以把自己反复回看的胸图专题集中管理，形成个人化的判读薄弱点清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于胸图，读者最常问的几个问题</h2>
+        <p>以下回答围绕胸图的使用方式、内容边界与学习建议展开，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">胸图适合哪些人使用？</button>
+          <div class="faq-a"><div class="faq-a-inner">胸图面向影像科医生、临床各科医师、医学生与规范化培训学员，也适合希望系统复习胸部影像判读要点的进修人员。胸图的内容组织按模态与部位分类，初学者可以按顺序通读，有经验者可以按征象检索。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">胸图里的影像标注能否用于教学演示？</button>
+          <div class="faq-a"><div class="faq-a-inner">胸图提供的解剖标注与病例对照说明可用于教学演示与个人学习场景。若涉及公开发表、课程售卖或商业用途，需遵守胸图平台的授权约定，并注明素材来源。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">胸图和普通影像数据库有什么区别？</button>
+          <div class="faq-a"><div class="faq-a-inner">胸图不止做归档，更强调判读路径。每一组胸图都附带观察顺序提示与易混征象区分线索，目标不是“看到”，而是让读者在下一次遇到相似胸图时能想起该先看哪里。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索不到想要的胸图怎么办？</button>
+          <div class="faq-a"><div class="faq-a-inner">建议把描述拆成更小的单元：先输入部位，如肺野、肺门、纵隔；再输入征象，如磨玻璃、结节、条索。胸图的检索支持部位与模态组合，关键词越短命中率通常越高。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">胸图的内容多久更新一次？</button>
+          <div class="faq-a"><div class="faq-a-inner">胸图按专题滚动更新，平均每月新增一组胸部影像专题并同步修订既有标注。读片路径与教学规范类内容在积累足够反馈后统一改版，以保证表述的一致性。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把胸图放进你的日常读片清单</h2>
+          <p>收藏本页，下次值班遇到拿不准的胸片或胸部CT胸图时，用检索快速回到对应专题，再按五区块顺序核对一遍。</p>
+        </div>
+        <a class="btn btn-primary" href="#atlas">回到胸图专辑</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>胸图｜胸部影像图谱资料库</h4>
+        <p>胸图以胸片与胸部CT为主要内容来源，围绕解剖标注、征象辨识与临床对照组织胸部影像资料，致力于让胸部影像阅片训练更系统、更可持续。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul class="footer-links">
+          <li><a href="#atlas">胸图专辑</a></li>
+          <li><a href="#anatomy">解剖对照</a></li>
+          <li><a href="#reading">读片路径</a></li>
+          <li><a href="#news">前沿动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题关键词</h4>
+        <ul class="footer-links">
+          <li><a href="#atlas">胸部正位胸图</a></li>
+          <li><a href="#atlas">胸部CT胸图</a></li>
+          <li><a href="#anatomy">肺段解剖标注</a></li>
+          <li><a href="#reading">影像判读路径</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 胸图医学影像研究组 版权所有</span>
+      <span>本站内容仅用于医学学习与影像判读训练参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 1024){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 胸图搜索 + 分类筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#atlasGrid .card'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-keys') || '') + ' ' + card.textContent;
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = !q || keys.toLowerCase().indexOf(q) !== -1;
+      var visible = matchCat && matchQ;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultCount.textContent = shown;
+    emptyState.hidden = shown !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(numEl.textContent, 10) || base;
+      if(liked){
+        numEl.textContent = cur + 1;
+        btn.setAttribute('aria-label','已点赞，取消点赞');
+      } else {
+        numEl.textContent = Math.max(0, cur - 1);
+        btn.setAttribute('aria-label','为这组胸图点赞');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本页胸图专题' : '☆ 收藏本页胸图专题';
+    showToast(saved ? '已收藏本页胸图专题' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可以分享给同事'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url); done(); });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('分享提示：可将本页胸图专题链接发送至科室讨论群');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
