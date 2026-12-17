@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄色传媒有限公司_品牌视觉策划与内容营销_影视制作整合传播</title>
+<meta name="description" content="黄色传媒有限公司专注品牌视觉策划、短视频制作、活动执行与整合传播，提供从创意到落地的一站式内容营销解决方案。">
+<meta name="keywords" content="黄色传媒有限公司,黄色传媒,品牌视觉策划,内容营销,影视制作,整合传播">
+<meta name="author" content="黄色传媒有限公司">
+<meta property="og:title" content="黄色传媒有限公司_品牌视觉策划与内容营销_影视制作整合传播">
+<meta property="og:description" content="黄色传媒有限公司专注品牌视觉策划、短视频制作、活动执行与整合传播，提供从创意到落地的一站式内容营销解决方案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --yellow:#F5B100;
+  --yellow-deep:#D99400;
+  --ink:#1B1E26;
+  --ink-soft:#3A4050;
+  --gray:#6B7280;
+  --line:#E6E8EE;
+  --bg:#F7F8FA;
+  --white:#FFFFFF;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(27,30,38,.08);
+  --shadow-hover:0 16px 40px rgba(27,30,38,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 10px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--yellow-deep);outline-offset:2px;border-radius:6px}
+::selection{background:var(--yellow);color:var(--ink)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.75rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1rem,1.4vw,1.22rem);letter-spacing:.02em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--yellow),var(--yellow-deep));
+  display:grid;place-items:center;color:var(--ink);font-size:1.05rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(245,177,0,.35);
+}
+.logo-text span{color:var(--yellow-deep)}
+.main-nav{display:flex;align-items:center;gap:.25rem}
+.main-nav a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:#FFF6DD;color:var(--ink)}
+.main-nav a.active{background:var(--ink);color:#fff}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;place-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:2.5px 0;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(245,177,0,.22),transparent 46%),
+    radial-gradient(circle at 8% 86%,rgba(245,177,0,.14),transparent 42%),
+    linear-gradient(180deg,#FFFFFF,var(--bg));
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  max-width:1200px;margin:0 auto;padding:0 1.25rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#FFF4D6;color:#8A6200;font-size:.82rem;font-weight:700;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3.15rem);line-height:1.24;font-weight:900;
+  letter-spacing:-.01em;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--yellow-deep);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:rgba(245,177,0,.28);border-radius:4px;z-index:-1;
+}
+.hero p.lead{
+  font-size:clamp(.98rem,1.2vw,1.1rem);color:var(--ink-soft);max-width:34em;margin-bottom:1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--yellow);color:var(--ink);box-shadow:0 8px 22px rgba(245,177,0,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(245,177,0,.45);background:var(--yellow-deep);color:#fff}
+.btn-ghost{border:1.5px solid var(--line);background:#fff;color:var(--ink-soft)}
+.btn-ghost:hover{border-color:var(--yellow);color:var(--ink);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem)}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.4vw,1.85rem);font-weight:900;color:var(--ink);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--gray)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  border:1px solid var(--line);
+}
+.hero-badge .dot{width:10px;height:10px;border-radius:50%;background:#12B76A;box-shadow:0 0 0 4px rgba(18,183,106,.15)}
+.hero-badge small{display:block;font-size:.72rem;color:var(--gray);line-height:1.3}
+.hero-badge b{font-size:.9rem}
+
+/* sections */
+.section{max-width:1200px;margin:0 auto;padding:clamp(2.6rem,6vw,4.6rem) 1.25rem}
+.section-head{max-width:720px;margin-bottom:clamp(1.6rem,3.5vw,2.6rem)}
+.section-head .eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--yellow-deep);margin-bottom:.55rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.15rem);font-weight:900;line-height:1.3;margin-bottom:.7rem}
+.section-head p{color:var(--gray);font-size:.97rem}
+
+/* service cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--yellow);
+  transform:scaleY(0);transform-origin:top;transition:transform .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:transparent}
+.card:hover::before{transform:scaleY(1)}
+.card-icon{
+  width:48px;height:48px;border-radius:13px;display:grid;place-items:center;
+  background:#FFF4D6;font-size:1.35rem;margin-bottom:1rem;
+}
+.card h3{font-size:1.08rem;font-weight:800;margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.92rem}
+
+/* about / split */
+.split{
+  max-width:1200px;margin:0 auto;padding:clamp(2.6rem,6vw,4.6rem) 1.25rem;
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.6rem);align-items:center;
+}
+.split-img img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:900;line-height:1.3;margin-bottom:1rem}
+.split p{color:var(--ink-soft);margin-bottom:1rem;font-size:.96rem}
+.checks{display:grid;gap:.6rem;margin-top:1.2rem}
+.checks li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft)}
+.checks li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;
+  background:var(--yellow);color:var(--ink);font-size:.75rem;font-weight:900;
+  display:grid;place-items:center;margin-top:.22rem;
+}
+
+/* filter + works */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--yellow);color:var(--ink)}
+.chip.is-active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:clamp(1rem,2vw,1.4rem)}
+.work{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.work-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:#eee}
+.work-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .work-img img{transform:scale(1.06)}
+.work-cat{
+  position:absolute;left:12px;top:12px;background:rgba(27,30,38,.82);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.work-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column}
+.work-body h3{font-size:1rem;font-weight:800;margin-bottom:.4rem}
+.work-body p{font-size:.87rem;color:var(--gray);flex:1}
+.work-meta{
+  display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;
+  padding-top:.8rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--gray);
+}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;font-size:.83rem;color:var(--gray);transition:.2s;border-radius:999px;padding:.2rem .5rem}
+.like-btn:hover{color:var(--yellow-deep);background:#FFF8E6}
+.like-btn.is-liked{color:var(--yellow-deep);font-weight:800}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--gray);padding:2.5rem 0;font-size:.95rem}
+
+/* insight / articles */
+.insight-list{display:grid;gap:1.1rem}
+.insight{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2vw,1.6rem);transition:box-shadow .22s,border-color .22s;
+}
+.insight:hover{box-shadow:var(--shadow);border-color:#F0DFAE}
+.insight-top{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:.6rem}
+.insight-tag{font-size:.74rem;font-weight:800;color:#8A6200;background:#FFF4D6;padding:.2rem .62rem;border-radius:999px}
+.insight-date{font-size:.78rem;color:var(--gray)}
+.insight h3{font-size:1.06rem;font-weight:800;margin-bottom:.5rem}
+.insight p{font-size:.92rem;color:var(--ink-soft)}
+.insight-foot{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:1rem}
+.mini-btn{
+  font-size:.82rem;padding:.34rem .85rem;border-radius:999px;border:1.5px solid var(--line);
+  color:var(--ink-soft);transition:.2s;background:#fff;
+}
+.mini-btn:hover{border-color:var(--yellow);color:var(--ink);transform:translateY(-1px)}
+.mini-btn.is-active{background:var(--yellow);border-color:var(--yellow);color:var(--ink);font-weight:700}
+.insight-more{display:none;margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line);color:var(--ink-soft);font-size:.9rem}
+.insight-more.open{display:block}
+
+/* search */
+.search-panel{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.6rem;
+}
+.search-panel input{
+  flex:1 1 240px;border:1.5px solid var(--line);border-radius:999px;padding:.62rem 1.1rem;
+  font-size:.93rem;color:var(--ink);background:#FAFBFC;transition:border-color .2s,box-shadow .2s;
+}
+.search-panel input:focus{outline:none;border-color:var(--yellow);box-shadow:0 0 0 4px rgba(245,177,0,.18);background:#fff}
+.search-hint{font-size:.83rem;color:var(--gray)}
+
+/* faq */
+.faq{display:grid;gap:.85rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:1.05rem 1.2rem;font-weight:700;font-size:.98rem;color:var(--ink);
+}
+.faq-q .plus{flex:none;width:26px;height:26px;border-radius:50%;background:#FFF4D6;color:var(--yellow-deep);display:grid;place-items:center;font-size:1rem;transition:.25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--yellow);color:var(--ink)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.15rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft)}
+
+/* contact */
+.contact-wrap{
+  max-width:1200px;margin:0 auto;padding:0 1.25rem clamp(2.6rem,6vw,4.6rem);
+}
+.contact-inner{
+  background:linear-gradient(135deg,#232733,#171A22);
+  border-radius:24px;padding:clamp(1.8rem,4vw,3.2rem);
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);
+  color:#E9EBF0;position:relative;overflow:hidden;
+}
+.contact-inner::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,177,0,.32),transparent 68%);
+}
+.contact-inner h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:900;margin-bottom:.8rem;line-height:1.3}
+.contact-inner p{color:#B6BBC7;font-size:.94rem;margin-bottom:1.2rem}
+.contact-list{display:grid;gap:.7rem;font-size:.92rem;color:#D5D9E1}
+.contact-list li{display:flex;gap:.6rem;align-items:flex-start}
+.contact-list li b{color:var(--yellow);font-weight:700;min-width:4.2em}
+.form-row{display:grid;gap:.75rem}
+.form-row input,.form-row textarea{
+  width:100%;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);
+  color:#fff;border-radius:11px;padding:.72rem 1rem;font-size:.92rem;transition:border-color .2s,background .2s;
+}
+.form-row textarea{min-height:104px;resize:vertical}
+.form-row input::placeholder,.form-row textarea::placeholder{color:#8A90A0}
+.form-row input:focus,.form-row textarea:focus{outline:none;border-color:var(--yellow);background:rgba(255,255,255,.12)}
+.form-msg{font-size:.84rem;color:#FFD66B;min-height:1.3em}
+
+/* footer */
+.site-footer{background:#FAFBFC;border-top:1px solid var(--line);padding:clamp(2rem,4vw,3rem) 1.25rem 1.4rem}
+.footer-grid{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);
+}
+.footer-grid h4{font-size:.92rem;font-weight:800;margin-bottom:.85rem;color:var(--ink)}
+.footer-grid p,.footer-grid a{font-size:.87rem;color:var(--gray);line-height:1.9}
+.footer-grid a:hover{color:var(--yellow-deep)}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1.2rem;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:var(--gray);
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.28s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--yellow);color:var(--ink)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,18px);
+  background:rgba(27,30,38,.94);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.87rem;opacity:0;visibility:hidden;transition:.28s;z-index:200;pointer-events:none;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .contact-inner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:72px}
+  .nav-toggle{display:grid}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;opacity:0;pointer-events:none;
+    transition:max-height .3s ease,opacity .25s ease,padding .25s;
+  }
+  .main-nav.open{max-height:420px;opacity:1;pointer-events:auto}
+  .main-nav a{padding:.7rem .9rem;border-radius:10px}
+  .site-header .header-inner{position:relative}
+  .hero{padding-top:1.6rem}
+  .hero-stats{gap:1.2rem}
+  .hero-badge{left:8px;bottom:10px;padding:.55rem .8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .works-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="黄色传媒有限公司首页">
+      <span class="logo-mark" aria-hidden="true">黄</span>
+      <span class="logo-text">黄色传媒<span>有限公司</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#services">核心业务</a>
+      <a href="#about">关于我们</a>
+      <a href="#works">精选案例</a>
+      <a href="#insight">行业洞察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-tag">● 品牌内容增长伙伴</span>
+        <h1 id="heroTitle">黄色传媒有限公司，让每一次<em>内容表达</em>都产生真实生意</h1>
+        <p class="lead">黄色传媒有限公司是一家聚焦品牌视觉策划、短视频制作、活动执行与整合传播的内容机构。我们以策略为骨架、以创意为血肉，为消费、零售、文旅与科技品牌搭建可持续的内容增长系统。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约品牌诊断</a>
+          <a class="btn btn-ghost" href="#works">查看精选案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>累计交付项目</span></div>
+          <div><strong>68</strong><span>长期合作品牌</span></div>
+          <div><strong>9年</strong><span>团队深耕内容行业</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=70"
+             alt="黄色传媒有限公司摄制团队在片场调整摄影机与灯光设备" loading="eager" width="1200" height="900"
+             onerror="this.style.background='linear-gradient(135deg,#F5B100,#D99400)';this.removeAttribute('src')">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          <span><small>当前排期</small><b>2026 年 Q1 档期开放中</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services" aria-labelledby="servicesTitle">
+    <div class="section-head reveal">
+      <p class="eyebrow">Core Business</p>
+      <h2 id="servicesTitle">五大核心业务，覆盖内容从策划到落地的全链路</h2>
+      <p>黄色传媒有限公司把复杂的传播需求拆解为可执行的模块，用统一的视觉语言与内容标准贯穿每个环节，让品牌资产在长期运营中持续增值。</p>
+    </div>
+    <div class="grid-cards">
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">◎</div>
+        <h3>品牌视觉策划</h3>
+        <p>从品牌定位、视觉识别系统到全渠道物料规范，输出一套可复用、可扩展的视觉语言，让品牌在线上线下保持统一识别。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">▶</div>
+        <h3>短视频与影视制作</h3>
+        <p>覆盖脚本、拍摄、后期、分发全流程，提供品牌宣传片、产品短片、达人共创视频与系列栏目化内容，兼顾质感与传播效率。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">◇</div>
+        <h3>活动策划与执行</h3>
+        <p>新品发布、快闪体验、行业沙龙与线下展陈的整体策划落地，从场地动线到内容编排，让现场体验服务于传播目标。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">✎</div>
+        <h3>内容营销代运营</h3>
+        <p>围绕社交平台的内容节奏、选题规划与数据复盘，为品牌建立稳定的内容更新机制，持续沉淀用户认知与互动资产。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">☁</div>
+        <h3>整合传播与投放</h3>
+        <p>内容与媒介联动，打通达人合作、平台资源与私域承接，让创意内容在正确的渠道触达正确的人群。</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon" aria-hidden="true">⌘</div>
+        <h3>数字资产搭建</h3>
+        <p>为品牌搭建内容素材库、模板体系与协作流程，降低后续团队复用成本，让内容生产走向标准化与可持续。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="split" id="about" aria-labelledby="aboutTitle">
+    <div class="split-img reveal">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1100&q=70"
+           alt="黄色传媒有限公司策划与创意团队在会议室讨论品牌视觉方案" loading="lazy" width="1100" height="756"
+           onerror="this.style.background='linear-gradient(135deg,#E6E8EE,#F5B100)';this.removeAttribute('src')">
+    </div>
+    <div class="reveal">
+      <p class="eyebrow" style="font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--yellow-deep);margin-bottom:.55rem">About Us</p>
+      <h2 id="aboutTitle">黄色传媒有限公司：用策略思维做内容，用内容能力做增长</h2>
+      <p>黄色传媒有限公司成立于内容行业变革最快的阶段。我们见过太多品牌在热点面前疲于奔命，也见过真正懂内容节奏的品牌如何在长期积累中赢下用户信任。因此，我们把团队结构设计成"策略 + 创意 + 制作 + 运营"的闭环，让每个项目既有审美表达，也有清晰的目标路径。</p>
+      <p>在黄色传媒有限公司内部，一份提案要经过品牌分析、竞品拆解、内容漏斗设计与制作可行性评估四道流程。我们不做脱离实际的创意，也不做只有数据却没有记忆点的内容。每一个镜头的质感、每一段文案的语感，都服务于品牌想要建立的那份长期印象。</p>
+      <ul class="checks">
+        <li>策略先行的项目立项机制，每份方案都对应明确的传播目标与衡量指标</li>
+        <li>自有摄制与后期团队，缩短沟通链条，保障交付节奏与画面质量</li>
+        <li>内容素材统一归档，品牌可随时调用，形成可复用的内容资产</li>
+        <li>专属项目对接人，从启动到复盘全程跟进，响应及时不踢皮球</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="section-head reveal">
+      <p class="eyebrow">Selected Works</p>
+      <h2 id="worksTitle">精选案例：看得见的品牌内容成果</h2>
+      <p>以下案例展示了黄色传媒有限公司在不同行业与传播阶段的做法。点击标签可筛选，点赞可以表达你的偏好，数据会实时变化。</p>
+    </div>
+    <div class="filter-bar" role="tablist" aria-label="案例类型筛选">
+      <button class="chip is-active" data-filter="all">全部案例</button>
+      <button class="chip" data-filter="video">短视频</button>
+      <button class="chip" data-filter="event">活动执行</button>
+      <button class="chip" data-filter="brand">品牌视觉</button>
+      <button class="chip" data-filter="campaign">整合传播</button>
+    </div>
+    <div class="works-grid" id="worksGrid">
+      <article class="work reveal" data-cat="video">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70"
+               alt="黄色传媒有限公司为饮品品牌拍摄的夏日系列短视频画面" loading="lazy" width="900" height="563">
+          <span class="work-cat">短视频</span>
+        </div>
+        <div class="work-body">
+          <h3>夏日饮品系列短片</h3>
+          <p>以「一口清凉」为主线，用连续五个生活切片讲述产品的陪伴感，覆盖平台信息流与品牌主页。</p>
+          <div class="work-meta">
+            <span>2026 · 消费饮品</span>
+            <button class="like-btn" type="button" data-likes="186" aria-pressed="false">♡ <span>186</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="event">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=70"
+               alt="黄色传媒有限公司策划的城市快闪活动现场布置与观众互动" loading="lazy" width="900" height="563">
+          <span class="work-cat">活动执行</span>
+        </div>
+        <div class="work-body">
+          <h3>城市快闪体验日</h3>
+          <p>在核心商圈打造限时主题空间，结合互动装置与现场内容采集，形成线上线下双重传播。</p>
+          <div class="work-meta">
+            <span>2026 · 零售线下</span>
+            <button class="like-btn" type="button" data-likes="243" aria-pressed="false">♡ <span>243</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="brand">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=70"
+               alt="黄色传媒有限公司输出的品牌视觉识别系统规范手册展示" loading="lazy" width="900" height="563">
+          <span class="work-cat">品牌视觉</span>
+        </div>
+        <div class="work-body">
+          <h3>新消费品牌视觉重塑</h3>
+          <p>重新梳理色彩、字体与图形体系，让品牌在包装、门店与线上空间呈现一致的高级感。</p>
+          <div class="work-meta">
+            <span>2025 · 消费零售</span>
+            <button class="like-btn" type="button" data-likes="309" aria-pressed="false">♡ <span>309</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="campaign">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=900&q=70"
+               alt="黄色传媒有限公司整合传播项目中的达人共创与内容分发现场" loading="lazy" width="900" height="563">
+          <span class="work-cat">整合传播</span>
+        </div>
+        <div class="work-body">
+          <h3>文旅目的地整合传播</h3>
+          <p>以城市故事为切口，串联达人内容、官方账号与线下体验，形成多触点协同的传播声量。</p>
+          <div class="work-meta">
+            <span>2025 · 文旅</span>
+            <button class="like-btn" type="button" data-likes="158" aria-pressed="false">♡ <span>158</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="video">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70"
+               alt="黄色传媒有限公司摄影棚内为科技品牌拍摄产品宣传片" loading="lazy" width="900" height="563">
+          <span class="work-cat">短视频</span>
+        </div>
+        <div class="work-body">
+          <h3>科技产品发布短片</h3>
+          <p>用微距与结构动画呈现产品工艺细节，帮助技术型产品用可感知的方式与用户沟通。</p>
+          <div class="work-meta">
+            <span>2025 · 科技</span>
+            <button class="like-btn" type="button" data-likes="201" aria-pressed="false">♡ <span>201</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="brand">
+        <div class="work-img">
+          <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=900&q=70"
+               alt="黄色传媒有限公司为餐饮品牌设计的门店视觉与菜单版式" loading="lazy" width="900" height="563">
+          <span class="work-cat">品牌视觉</span>
+        </div>
+        <div class="work-body">
+          <h3>餐饮品牌门店视觉升级</h3>
+          <p>从招牌到菜单版式建立统一识别，让门店空间本身成为可被拍照分享的内容素材。</p>
+          <div class="work-meta">
+            <span>2025 · 餐饮</span>
+            <button class="like-btn" type="button" data-likes="127" aria-pressed="false">♡ <span>127</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section class="section" id="insight" aria-labelledby="insightTitle">
+    <div class="section-head reveal">
+      <p class="eyebrow">Insights</p>
+      <h2 id="insightTitle">行业洞察：关于品牌内容的一些观察与判断</h2>
+      <p>黄色传媒有限公司定期整理一线项目中的思考。你可以搜索关键词，也可以展开阅读全文、收藏感兴趣的内容。</p>
+    </div>
+
+    <div class="search-panel">
+      <input type="search" id="insightSearch" placeholder="搜索洞察内容，如：短视频、视觉、活动…" aria-label="搜索行业洞察内容">
+      <span class="search-hint" id="searchHint">共 4 篇内容</span>
+    </div>
+
+    <div class="insight-list" id="insightList">
+      <article class="insight reveal" data-keywords="短视频 内容 节奏 平台">
+        <div class="insight-top">
+          <span class="insight-tag">短视频观察</span>
+          <span class="insight-date">2026-11-18</span>
+        </div>
+        <h3>短视频进入"系列化"阶段，品牌需要的是内容节奏而不是爆款</h3>
+        <p>单条爆款带来的关注正在变得短暂，用户开始习惯跟随一档持续更新的内容。品牌如果只追求单点爆发，很难形成稳定的用户记忆。</p>
+        <div class="insight-more">
+          <p>在实际项目中，黄色传媒有限公司更倾向于先为品牌设计一个可持续更新的栏目骨架：固定的开场识别、稳定的视觉调性、可延展的选题池。这样的结构让内容团队不必每次从零开始，也让用户的观看习惯逐步养成。当用户开始期待下一期，内容的价值就从"被刷到"变成了"被等待"。</p>
+        </div>
+        <div class="insight-foot">
+          <button class="mini-btn js-expand" type="button" aria-expanded="false">展开阅读</button>
+          <button class="mini-btn js-save" type="button" aria-pressed="false">收藏</button>
+          <button class="mini-btn js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="insight reveal" data-keywords="视觉 品牌 识别 系统">
+        <div class="insight-top">
+          <span class="insight-tag">品牌视觉</span>
+          <span class="insight-date">2026-10-29</span>
+        </div>
+        <h3>视觉系统不是一本手册，而是一套让团队快速做对决策的工具</h3>
+        <p>很多品牌把视觉规范当作一次性的交付物，结果半年后物料就开始走样。真正有效的视觉系统，应该降低每一次创作的沟通成本。</p>
+        <div class="insight-more">
+          <p>在黄色传媒有限公司的实践里，视觉系统会同时给出"明确规则"与"弹性空间"：明确的色彩比例、字体层级和安全边距，保证品牌识别稳定；弹性空间则留给不同渠道的内容形态，避免规范成为创意的束缚。我们还习惯把规范转译成可直接套用的版式模板，让非设计岗同事也能产出合格的物料。</p>
+        </div>
+        <div class="insight-foot">
+          <button class="mini-btn js-expand" type="button" aria-expanded="false">展开阅读</button>
+          <button class="mini-btn js-save" type="button" aria-pressed="false">收藏</button>
+          <button class="mini-btn js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="insight reveal" data-keywords="活动 线下 体验 现场 内容">
+        <div class="insight-top">
+          <span class="insight-tag">活动执行</span>
+          <span class="insight-date">2026-09-15</span>
+        </div>
+        <h3>线下活动的第二次生命，取决于内容采集的前置设计</h3>
+        <p>活动现场只有几小时，但内容可以传播数周。差别在于，是否在活动策划阶段就把内容采集纳入动线设计与环节编排。</p>
+        <div class="insight-more">
+          <p>黄色传媒有限公司在策划每一场活动时，都会先列出计划产出的内容清单：哪些环节适合快剪、哪些画面值得慢节奏呈现、需要预留哪些拍摄机位与灯光条件。这样做的结果是，活动结束当天就能释放第一批内容，让线上声量与线下体验形成接力，而不是各说各话。</p>
+        </div>
+        <div class="insight-foot">
+          <button class="mini-btn js-expand" type="button" aria-expanded="false">展开阅读</button>
+          <button class="mini-btn js-save" type="button" aria-pressed="false">收藏</button>
+          <button class="mini-btn js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="insight reveal" data-keywords="整合 传播 投放 渠道 内容 营销">
+        <div class="insight-top">
+          <span class="insight-tag">整合传播</span>
+          <span class="insight-date">2026-08-06</span>
+        </div>
+        <h3>整合传播的关键，是让内容与渠道在同一套目标下协同</h3>
+        <p>内容做得好却没人看到，或者渠道铺得广却内容平平，都是常见的浪费。整合的意义在于让每一份投入都指向同一个用户动作。</p>
+        <div class="insight-more">
+          <p>黄色传媒有限公司通常从目标动作倒推：用户最终要完成的是认知、互动还是转化？据此决定内容形态的优先级，再匹配渠道的角色分工。达人内容负责建立信任，官方账号承担沉淀与承接，私域与线下则完成闭环。渠道之间不是并列关系，而是有先后、有配合的接力。</p>
+        </div>
+        <div class="insight-foot">
+          <button class="mini-btn js-expand" type="button" aria-expanded="false">展开阅读</button>
+          <button class="mini-btn js-save" type="button" aria-pressed="false">收藏</button>
+          <button class="mini-btn js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faqTitle">常见问题，帮你更快了解合作方式</h2>
+      <p>如果你有更具体的问题，欢迎通过页面底部的联系方式与黄色传媒有限公司沟通。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">黄色传媒有限公司如何判断一个品牌是否需要重新做视觉策划？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>通常有三种信号值得关注：不同渠道的物料风格开始各自为政；新同事需要反复确认基础规范；以及用户在提及品牌时无法用一句话概括其气质。出现这些情况时，系统梳理视觉识别往往比单点修改更有效率。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">一个短视频项目从启动到交付大概需要多长时间？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>节奏取决于内容复杂度。单条品牌短片从需求确认到成片交付通常需要三到五周，包含策略梳理、脚本、拍摄与后期。系列化内容在第一条完成后会明显提速，因为我们会在首期确定视觉基准与制作流程。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">线下活动的执行范围包含哪些内容？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>黄色传媒有限公司可承接从创意概念、动线设计、视觉物料、现场执行到内容采集的完整链条，也可以根据你的现有资源只负责其中的部分环节。我们会在启动会上明确彼此分工，避免现场出现责任真空。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">内容营销代运营如何衡量效果？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>我们会在项目启动时与品牌共同确定指标组合，通常包含内容产能、互动质量、用户沉淀与业务承接四个方面。每月提供复盘报告，说明哪些选题表现超出预期、哪些需要调整，让投入与产出的关系保持透明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">黄色传媒有限公司是否支持跨城市项目合作？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>支持。我们的摄制与执行团队可根据项目需要前往不同城市作业，同时依托线上协作流程完成前期沟通、脚本确认与样片反馈，尽量压缩异地项目的沟通成本。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-wrap" id="contact" aria-labelledby="contactTitle">
+    <div class="contact-inner reveal">
+      <div>
+        <h2 id="contactTitle">把你的内容需求告诉我们</h2>
+        <p>黄色传媒有限公司会在收到信息后的一个工作日内回复，并为你安排一次免费的初步需求沟通。</p>
+        <ul class="contact-list">
+          <li><b>商务邮箱</b><span>hello@yellowmedia.example</span></li>
+          <li><b>咨询电话</b><span>400-000-0000（工作日 9:30–18:30）</span></li>
+          <li><b>办公地址</b><span>创意产业园 B 座 6 层</span></li>
+          <li><b>合作范围</b><span>品牌视觉、短视频、活动执行、内容代运营</span></li>
+        </ul>
+      </div>
+      <form class="form-row" id="contactForm" novalidate>
+        <input type="text" name="name" placeholder="您的称呼" aria-label="您的称呼" required>
+        <input type="text" name="contact" placeholder="联系方式（手机或邮箱）" aria-label="联系方式" required>
+        <textarea name="message" placeholder="简单描述项目背景与预期目标" aria-label="项目描述"></textarea>
+        <button class="btn btn-primary" type="submit">提交合作意向</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>黄色传媒有限公司</h4>
+      <p>聚焦品牌视觉策划、短视频制作、活动执行与整合传播，帮助品牌建立可持续的内容增长系统。我们相信，稳定的内容能力比偶然的爆款更有价值。</p>
+    </div>
+    <div>
+      <h4>业务导航</h4>
+      <p><a href="#services">核心业务</a></p>
+      <p><a href="#works">精选案例</a></p>
+      <p><a href="#insight">行业洞察</a></p>
+      <p><a href="#contact">合作咨询</a></p>
+    </div>
+    <div>
+      <h4>关于</h4>
+      <p><a href="#about">团队介绍</a></p>
+      <p><a href="#faq">常见问题</a></p>
+      <p>内容方法论</p>
+      <p>加入我们</p>
+    </div>
+    <div>
+      <h4>联系</h4>
+      <p>hello@yellowmedia.example</p>
+      <p>400-000-0000</p>
+      <p>创意产业园 B 座 6 层</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 黄色传媒有限公司 版权所有</span>
+    <span>品牌内容 · 视觉策划 · 整合传播</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = ['services','about','works','insight','faq','contact'].map(function(id){return document.getElementById(id);});
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  function highlight(){
+    var pos = window.scrollY + 120, current = '';
+    sections.forEach(function(sec){ if(sec && sec.offsetTop <= pos) current = sec.id; });
+    navLinks.forEach(function(link){
+      var href = link.getAttribute('href').slice(1);
+      link.classList.toggle('active', href === current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('#worksGrid .work');
+  var emptyTip = null;
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var filter = chip.dataset.filter, shown = 0;
+      works.forEach(function(w){
+        var match = (filter === 'all' || w.dataset.cat === filter);
+        w.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      if(emptyTip){ emptyTip.remove(); emptyTip = null; }
+      if(shown === 0){
+        emptyTip = document.createElement('p');
+        emptyTip.className = 'empty-tip';
+        emptyTip.textContent = '该类型下暂无案例，试试其他标签。';
+        document.getElementById('worksGrid').appendChild(emptyTip);
+      }
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      var base = parseInt(btn.dataset.likes, 10);
+      var num = liked ? base + 1 : base;
+      btn.querySelector('span').textContent = num;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 洞察展开 */
+  document.querySelectorAll('.js-expand').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var article = btn.closest('.insight');
+      var more = article.querySelector('.insight-more');
+      var open = more.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起内容' : '展开阅读';
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-active');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，方便稍后查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href + '#insight';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('insightSearch');
+  var insights = document.querySelectorAll('#insightList .insight');
+  var searchHint = document.getElementById('searchHint');
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    insights.forEach(function(item){
+      var text = (item.querySelector('h3').textContent + ' ' + item.querySelector('p').textContent + ' ' + (item.dataset.keywords || '')).toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      item.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    searchHint.textContent = q ? ('找到 ' + count + ' 篇相关洞察') : ('共 ' + insights.length + ' 篇内容');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var contact = form.contact.value.trim();
+    if(!name || !contact){
+      formMsg.textContent = '请填写称呼与联系方式，方便我们与你取得联系。';
+      return;
+    }
+    formMsg.textContent = '提交成功！黄色传媒有限公司将在 1 个工作日内与你联系。';
+    form.reset();
+    showToast('合作意已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "黄色传媒有限公司",
+  "alternateName": "黄色传媒",
+  "description": "黄色传媒有限公司专注品牌视觉策划、短视频制作、活动执行与整合传播，提供一站式内容营销解决方案。",
+  "email": "hello@yellowmedia.example",
+  "telephone": "400-000-0000",
+  "foundingDate": "2017",
+  "areaServed": "中国",
+  "knowsAbout": ["品牌视觉策划","短视频制作","活动执行","内容营销","整合传播"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "创意产业园 B 座 6 层",
+    "addressCountry": "CN"
+  }
+}
+</script>
+</body>
+</html>
